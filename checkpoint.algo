@@ -1,0 +1,35 @@
+ALGORITHM horri
+VAR
+STRING sentence;    
+INTEGER  i,j,k,   number,  vowels,charcount;
+    charcount:=0;
+    number:=0;
+    vowels:=0;
+    i:=0;
+    j:=0;
+    k:=0;
+BEGIN
+    write ("write a sentence.");
+    read( sentence);
+    WHILE (sentence[i]<>'.') DO
+    
+        IF (sentence[i] = a or A or e or E or o or O or i or I or u or U or y or Y) THEN
+        vowels++;
+        i++;
+        ELSE
+        i++;
+        END_IF
+    END_WHILE
+    WHILE (sentence[i]<>'.') 
+            charcount:=+1
+            i++;
+    END_WHILE
+    WHILE (sentence [k]<>'.' ) DO
+        IF (sentence [k] = '') THEN
+            number:=+1
+            k++;
+        ELSE
+            k++;
+        END_IF
+    END_WHILE
+END
